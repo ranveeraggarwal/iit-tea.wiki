@@ -1,0 +1,3 @@
+- [x] Add and remove dots
+- [ ] Add a UI element to modify the hour variable
+- [ ] Add a UI element to get details of the currently selected dot
