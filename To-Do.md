@@ -1,3 +1,9 @@
 - [x] Add and remove dots
-- [ ] Add a UI element to modify the hour variable
-- [ ] Add a UI element to get details of the currently selected dot
+- [x] Add a UI element to modify the hour variable
+- [x] Add a UI element to get details of the currently selected dot
+- [x] Adding a marker for user location
+- [ ] Fix the data in the json
+- [ ] Write-ups
+- [ ] Clicking pictures (if any remain)
+- [ ] Cleaning up pictures
+- [ ] Writing the `onclick` wala code to put all the writeup, rating, menu etc.
